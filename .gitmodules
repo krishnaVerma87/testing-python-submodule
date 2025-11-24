@@ -1,0 +1,3 @@
+[submodule "voting-application"]
+	path = voting-application
+	url = https://github.com/krishnaVerma87/voting-application.git
